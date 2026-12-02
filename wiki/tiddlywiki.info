@@ -8,7 +8,8 @@
         "nikorion/dyntable",
         "nikorion/plugin-info-tree",
         "nikorion/scroll-layout",
-        "nikorion/detect-language"
+        "nikorion/detect-language",
+        "nikorion/dev-lingo"
     ],
     "themes": [
         "tiddlywiki/vanilla"
