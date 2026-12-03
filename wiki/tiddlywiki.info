@@ -1,8 +1,6 @@
 {
     "description": "TW-Font-Manager development wiki",
     "plugins": [
-        "tiddlywiki/filesystem",
-        "tiddlywiki/tiddlyweb",
         "nikorion/font-manager",
         "tiddlywiki/highlight",
         "nikorion/dyntable",
