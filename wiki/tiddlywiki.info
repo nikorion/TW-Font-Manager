@@ -5,6 +5,10 @@
         "tiddlywiki/highlight",
         "nikorion/dyntable",
         "nikorion/plugin-info-tree",
+        "nikorion/folio",
+        "nikorion/palettes",
+        "nikorion/fonts",
+        "nikorion/scroll-layout",
         "nikorion/detect-language",
         "nikorion/dev-lingo"
     ],
