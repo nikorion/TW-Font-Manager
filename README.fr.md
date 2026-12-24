@@ -34,6 +34,8 @@ pnpm dev      # wiki de dev + rechargement à chaud ; l'URL (port libre aléatoi
 pnpm build    # dist/TW-Font-Manager-Plugin.json + docs/ (wiki de démo, publié par la CI)
 ```
 
+Le wiki de dev prend le thème Folio dans les sources locales de [TW-Themes](https://github.com/nikorion/TW-Themes). La démo ne le contient pas : elle charge le thème publié à son ouverture (`demo/online-theme.tid`), et s'ouvre avec Vanilla si elle n'y parvient pas.
+
 Les sources sont dans `src/font-manager/`.
 
 ## Fichiers
