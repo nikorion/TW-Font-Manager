@@ -36,7 +36,7 @@ Un texte fantaisie.
 
 Les polices importées sont toujours enregistrées en tiddlers `text/css`. Ce n’est pas obligatoire pour une feuille de style, mais avec le type wikitext par défaut, TiddlyWiki analyserait les très longues données base64 comme du wikitexte (ce qui provoquerait des lenteurs, voire corromprait la police si le base64 contient une séquence `//`, lue comme du balisage d’italique).
 
-Le plugin lui-même n’embarque pas de polices, mais il offre des facilités. Comme une liste filtrable -- selon différents critères -- de celles qu’on a importées avec le gestionnaire (dont le titre commence par `$:/fonts/`) et leur édition, pour définir leur type à la main (sans, serif, mono, script, fantasy), leur attribuer un rang (★ à ★★★★), fournir la licence et la source.
+Le plugin lui-même n’embarque pas de polices. L’onglet ''Polices'' de sa page, dans le panneau de configuration, liste les polices importées avec le gestionnaire (dont le titre commence par `$:/fonts/`), avec un aperçu, leur type et leur rang ; avec le plugin Dynamic Table, la liste devient un tableau triable. Le type (sans, serif, mono, script, fantasy), le rang (★ à ★★★★), la licence et la source se renseignent à la main, dans les champs du tiddler de police (`font-type`, `rank`, `licence`, `source`).
 
 Exemples de collections en ligne de polices : [[Dafont|https://www.dafont.com/fr/]] • [[FontLibrary|https://fontlibrary.org/]] • [[FontSquirrel|https://www.fontsquirrel.com/]] • [[Google Fonts|https://fonts.google.com/]]
 
@@ -54,4 +54,4 @@ Avec un wiki servi par Node.js, la police importée est écrite à côté de vos
 [prefix[$:/fonts/]search-replace:g:regexp[/|\\],[_]addprefix[system/fonts/]]
 ```
 
-Les fichiers des polices vont alors être redirigé dans `tiddlers/system/fonts/`. Si un tiddler `$:/config/FileSystemPaths` existe déjà, ajoutez la ligne au-dessus des autres, car les premières sont prioritaires. C’est un réglage de TiddlyWiki : un plugin ne peut pas le faire lui-même ; les wikis mono-fichier ne sont pas concernés.
+Les fichiers des polices vont alors être redirigés dans `tiddlers/system/fonts/`. Si un tiddler `$:/config/FileSystemPaths` existe déjà, ajoutez la ligne au-dessus des autres, car les premières sont prioritaires. C’est un réglage de TiddlyWiki : un plugin ne peut pas le faire lui-même ; les wikis mono-fichier ne sont pas concernés.
