@@ -1,7 +1,7 @@
 title: $:/plugins/nikorion/font-manager/language/en-GB/readme
 type: text/vnd.tiddlywiki
 
-A web font manager for TiddlyWiki. Drop a font file (`.woff2`, `.woff`, `.ttf`, `.otf`) onto the wiki: it becomes a self-contained font tiddler holding a `@font-face` rule with the font embedded in base64 — no network request, works offline and in single-file wikis.
+An online tool that provides fonts for TiddlyWiki: ready-made ones, and yours once converted. The [[home page|Font Manager]] is where you convert, drag and download them. There is nothing to install: a font tiddler works on its own in your wiki, offline too and in a single-file wiki, because the font is embedded in it.
 
 !! Font tiddler
 
@@ -20,7 +20,7 @@ type:  text/css
 
 ! Using the font
 
-Drag a font file onto the wiki and import it from the usual import screen. Once imported, the font is available to any CSS in the wiki. Reference it by name with `font-family`, for example in a stylesheet tiddler:
+Drag the font tiddler onto your wiki, then confirm the import. Any CSS in your wiki can then use the font. Reference it by name with `font-family`, for example in a stylesheet tiddler:
 
 ```css
 .tc-tiddler-title { font-family: "Lobster"; }
@@ -36,15 +36,17 @@ Some fancy text.
 
 Imported fonts are always stored as `text/css` tiddlers. This is not mandatory for a stylesheet, but with the default wikitext type TiddlyWiki would parse the very long base64 data as wikitext (which would cause slowness, and could even corrupt the font if the base64 contains a `//` sequence, read as italic markup).
 
-The plugin itself ships no fonts. The ''Fonts'' tab of its page in the Control Panel lists the fonts imported with the manager (those whose title starts with `$:/fonts/`), with a preview, their type and their rank; with the Dynamic Table plugin, the list is a sortable table. The type (sans, serif, mono, script, fantasy), the rank (★ to ★★★★), the licence and the source are set by hand, as fields of the font tiddler (`font-type`, `rank`, `licence`, `source`).
+The type (sans, serif, mono, script, fantasy), the rank (★ to ★★★★), the licence and the source are optional fields of the font tiddler (`font-type`, `rank`, `licence`, `source`).
+
+Before you publish a wiki that embeds a font, check that its licence allows it.
 
 Online font collections: [[Dafont|https://www.dafont.com/]] • [[FontLibrary|https://fontlibrary.org/]] • [[FontSquirrel|https://www.fontsquirrel.com/]] • [[Google Fonts|https://fonts.google.com/]]
 
 ! WOFF2 conversion
 
-`.ttf` and `.otf` files are converted to WOFF2 while they are imported (typically 40 to 80 % smaller). The conversion can be turned off in ''Settings'' > ''Font Manager''. `.woff` (WOFF 1) files are not converted: they are already compressed, so they would gain too little from WOFF2.
+`.ttf` and `.otf` files are converted to WOFF2 when you drop them here (typically 40 to 80 % smaller). The conversion can be turned off in ''Settings'' > ''Font Manager''. `.woff` (WOFF 1) files are not converted: they are already compressed, so they would gain too little from WOFF2.
 
-The conversion relies on the [[woff2-encoder|https://github.com/itskyedo/woff2-encoder]] library (MIT licence), a WebAssembly WOFF2 encoder bundled in the plugin. It was chosen because it is entirely self-contained: the WebAssembly module is inlined in the file, with no download and no server. The conversion therefore runs in the browser, offline and in a single-file wiki, like the rest of the plugin. As it weighs about 1 MB, it is only loaded when you import a `.ttf` or `.otf` file, and only once per browsing session.
+The conversion relies on the [[woff2-encoder|https://github.com/itskyedo/woff2-encoder]] library (MIT licence), a WebAssembly WOFF2 encoder bundled in this page. It was chosen because it is entirely self-contained: the WebAssembly module is inlined in the file, with no download and no server. The conversion therefore runs in your browser: no file is sent over the internet. As it weighs about 1 MB, it is only loaded when you import a `.ttf` or `.otf` file, and only once per browsing session.
 
 ! Saving to disk
 

@@ -5,24 +5,26 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-A TiddlyWiki plugin that turns dropped font files into ready-to-use stylesheet tiddlers.
+An online tool, itself a TiddlyWiki, that provides fonts for your wikis: 39 ready-made ones, and your own font files turned into tiddlers.
+
+**[Open the tool](https://nikorion.github.io/TW-Font-Manager/)**
 
 ## Overview
 
-Drop a `.woff2`/`.woff`/`.ttf`/`.otf` file onto the wiki: a `th-importing-file` hook (`modules/startup.js`) turns it into a `text/css` tiddler (`$:/fonts/<name>`) tagged `$:/tags/Stylesheet`, embedding the font as a base64 `@font-face` declaration, then hands it to the normal import screen. No external requests, no separate font files to manage. The plugin ships no font; the dev wiki (`wiki/tiddlers/system/fonts/`) and the online demo hold a sample collection.
+The home page has two areas:
 
-## Installation
+- **Convert a font**: drop `.ttf`, `.otf`, `.woff` or `.woff2` files. Each one becomes a `text/css` tiddler, `$:/fonts/<name>`, tagged `$:/tags/Stylesheet`, with the font embedded in base64 in a `@font-face` rule. TTF and OTF files are converted to WOFF2 on the way. Everything runs in the browser; the converted fonts last until the page is closed or reloaded.
+- **Ready-made fonts**: the collection kept in `wiki/tiddlers/system/fonts/`.
 
-**Live demo**: [https://nikorion.github.io/TW-Font-Manager/](https://nikorion.github.io/TW-Font-Manager/) — try the plugin before installing it.
+From either list, drag the name of a font onto a wiki, or download it as a JSON file. The wiki that receives it needs no plugin.
 
-**From the nikorion plugin library** (TiddlyWiki then offers each new version as an update):
+Font Manager is not a plugin to install, and it is not in the nikorion plugin library. Its engine in `src/font-manager/` keeps the structure of a plugin because that is how TiddlyWiki loads code.
 
-1. On [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), drag the **nikorion plugin library** button onto your wiki (once per wiki).
-2. Open *Control Panel → Plugins → Get more plugins → Open plugin library*, choose the nikorion tab and install **Font Manager**.
+## Adding a font to the collection
 
-**By hand**: download [`TW-Font-Manager-Plugin.json`](https://nikorion.github.io/TW-Font-Manager/TW-Font-Manager-Plugin.json) and drag it onto your wiki.
-
-Requires TiddlyWiki ≥ 5.2.0.
+1. Run `pnpm dev`, then drop the font file on the home page: its tiddler is written to `wiki/tiddlers/system/fonts/`.
+2. Give the tiddler a `font-type` field (`sans`, `serif`, `mono`, `script` or `fantasy`): this field moves the font from the converted list to the collection. The `rank` field (★ to ★★★★) is optional.
+3. Check that the licence of the font allows it to be redistributed, then commit the two files.
 
 ## Development
 
@@ -31,10 +33,10 @@ Clone [tw-dev](https://github.com/nikorion/tw-dev) next to this repository: `pnp
 ```
 pnpm install
 pnpm dev      # dev wiki + hot reload; the URL (random free port) is printed on start
-pnpm build    # dist/TW-Font-Manager-Plugin.json + docs/ (demo wiki, published by CI)
+pnpm build    # docs/ (the online tool, published by CI)
 ```
 
-The dev wiki takes the Folio theme from the local sources of [TW-Themes](https://github.com/nikorion/TW-Themes). The demo does not hold it: it loads the published theme when it opens (`demo/online-theme.tid`), and opens with Vanilla if it cannot.
+The dev wiki takes the Folio theme from the local sources of [TW-Themes](https://github.com/nikorion/TW-Themes). The online tool does not hold it: it loads the published theme when it opens (`demo/online-theme.tid`), and opens with Vanilla if it cannot.
 
 Sources are in `src/font-manager/`.
 
@@ -44,9 +46,15 @@ Sources are in `src/font-manager/`.
 |---|---|
 | `src/font-manager/plugin.info` | Plugin metadata |
 | `src/font-manager/modules/startup.js` | Font-file import hook |
-| `wiki/tiddlers/system/fonts/` | Demo fonts, one `@font-face` stylesheet tiddler each (dev wiki and demo only, not in the plugin) |
+| `src/font-manager/dyntable/` | Columns of the font tables |
+| `wiki/tiddlers/Font Manager.tid` | Home page; its text is in `wiki/tiddlers/language/` |
+| `wiki/tiddlers/system/fonts/` | Ready-made fonts, one `@font-face` stylesheet tiddler each |
 
 ## Version history
+
+**v0.6.0 (2026-12-26)**
+
+Online tool instead of a plugin to install: home page with a drop zone, list of converted fonts, download of each font. The plugin file is no longer published.
 
 **v0.5.0 (2026-10-12)**
 

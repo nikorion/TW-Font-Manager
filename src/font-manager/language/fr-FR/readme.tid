@@ -1,7 +1,7 @@
 title: $:/plugins/nikorion/font-manager/language/fr-FR/readme
 type: text/vnd.tiddlywiki
 
-Un gestionnaire de polices web pour TiddlyWiki. Déposez un fichier de police (`.woff2`, `.woff`, `.ttf`, `.otf`) sur le wiki : il devient un tiddler de police autonome contenant une règle `@font-face` avec la police embarquée en base64 — aucune requête réseau, fonctionne hors ligne et dans les wikis mono-fichier.
+Un utilitaire en ligne qui fournit des polices pour TiddlyWiki : des polices prêtes à l’emploi, et les vôtres une fois converties. La [[page d’accueil|Font Manager]] sert à les convertir, à les glisser et à les télécharger. Il n’y a rien à installer : un tiddler de police fonctionne seul dans votre wiki, même hors ligne et dans un wiki mono-fichier, car la police y est intégrée.
 
 !! Tiddler de police
 
@@ -20,7 +20,7 @@ type:  text/css
 
 ! Utilisation de la police
 
-Glissez un fichier de police sur le wiki et importez-le depuis l’écran d’import habituel. Une fois importée, la police est disponible pour n’importe quelle CSS du wiki. Référencez-la par son nom avec `font-family`, par exemple dans un tiddler feuille de style :
+Glissez le tiddler de police sur votre wiki, puis validez l’import. Toutes les CSS de votre wiki peuvent alors utiliser la police. Appelez-la par son nom avec `font-family`, par exemple dans un tiddler feuille de style :
 
 ```css
 .tc-tiddler-title { font-family: "Lobster"; }
@@ -36,15 +36,17 @@ Un texte fantaisie.
 
 Les polices importées sont toujours enregistrées en tiddlers `text/css`. Ce n’est pas obligatoire pour une feuille de style, mais avec le type wikitext par défaut, TiddlyWiki analyserait les très longues données base64 comme du wikitexte (ce qui provoquerait des lenteurs, voire corromprait la police si le base64 contient une séquence `//`, lue comme du balisage d’italique).
 
-Le plugin lui-même n’embarque pas de polices. L’onglet ''Polices'' de sa page, dans le panneau de configuration, liste les polices importées avec le gestionnaire (dont le titre commence par `$:/fonts/`), avec un aperçu, leur type et leur rang ; avec le plugin Dynamic Table, la liste devient un tableau triable. Le type (sans, serif, mono, script, fantasy), le rang (★ à ★★★★), la licence et la source se renseignent à la main, dans les champs du tiddler de police (`font-type`, `rank`, `licence`, `source`).
+Le type (sans, serif, mono, script, fantasy), le rang (★ à ★★★★), la licence et la source sont des champs facultatifs du tiddler de police (`font-type`, `rank`, `licence`, `source`).
+
+Avant de publier un wiki qui intègre une police, vérifiez que sa licence le permet.
 
 Exemples de collections en ligne de polices : [[Dafont|https://www.dafont.com/fr/]] • [[FontLibrary|https://fontlibrary.org/]] • [[FontSquirrel|https://www.fontsquirrel.com/]] • [[Google Fonts|https://fonts.google.com/]]
 
 ! Conversion en WOFF2
 
-Les fichiers `.ttf` et `.otf` sont convertis en WOFF2 pendant l’import (généralement 40 à 80 % plus légers). Conversion qui peut être désactivée dans ''Réglages'' > ''Font Manager''. Les fichiers `.woff` (WOFF 1) ne sont pas convertis : étant déjà compressés, ils gagneraient trop peu à passer en WOFF2.
+Les fichiers `.ttf` et `.otf` sont convertis en WOFF2 quand vous les déposez ici (généralement 40 à 80 % plus légers). La conversion peut être désactivée dans ''Réglages'' > ''Font Manager''. Les fichiers `.woff` (WOFF 1) ne sont pas convertis : étant déjà compressés, ils gagneraient trop peu à passer en WOFF2.
 
-La conversion repose sur la bibliothèque [[woff2-encoder|https://github.com/itskyedo/woff2-encoder]] (licence MIT), un encodeur WOFF2 en WebAssembly, embarqué dans le plugin. Elle a été retenue parce que son code est entièrement autonome : le module WebAssembly est inclus dans le fichier, sans téléchargement ni serveur. La conversion se fait donc dans le navigateur, hors ligne et dans un wiki mono-fichier, comme le reste du plugin. Comme elle pèse environ 1 Mo, elle n’est chargée que si vous importez un `.ttf` ou un `.otf`, et une seule fois par session de navigation.
+La conversion repose sur la bibliothèque [[woff2-encoder|https://github.com/itskyedo/woff2-encoder]] (licence MIT), un encodeur WOFF2 en WebAssembly, embarqué dans cette page. Elle a été retenue parce que son code est entièrement autonome : le module WebAssembly est inclus dans le fichier, sans téléchargement ni serveur. La conversion se fait donc dans votre navigateur : aucun fichier n’est envoyé sur internet. Comme elle pèse environ 1 Mo, elle n’est chargée que si vous importez un `.ttf` ou un `.otf`, et une seule fois par session de navigation.
 
 ! Enregistrement sur disque
 

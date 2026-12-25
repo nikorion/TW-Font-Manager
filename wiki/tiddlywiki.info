@@ -1,5 +1,5 @@
 {
-    "description": "TW-Font-Manager development wiki",
+    "description": "TW-Font-Manager: online font tool for TiddlyWiki",
     "plugins": [
         "nikorion/font-manager",
         "tiddlywiki/highlight",
@@ -21,29 +21,11 @@
         "retain-original-tiddler-path": true
     },
     "build": {
-        "plugin-json": [
-            "--output",
-            "dist",
-            "--render",
-            "$:/core/templates/exporters/JsonFile",
-            "TW-Font-Manager-Plugin.json",
-            "text/plain",
-            "",
-            "exportFilter",
-            "[[$:/plugins/nikorion/font-manager]]"
-        ],
         "demo": [
             "--output",
             "docs",
             "--load",
             "demo",
-            "--render",
-            "$:/core/templates/exporters/JsonFile",
-            "TW-Font-Manager-Plugin.json",
-            "text/plain",
-            "",
-            "exportFilter",
-            "[[$:/plugins/nikorion/font-manager]]",
             "--savetiddlers",
             "[!is[system]] :filter[get[type]prefix[image/]] -[get[type]match[image/svg+xml]]",
             "images",

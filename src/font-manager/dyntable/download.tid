@@ -1,0 +1,8 @@
+tags: $:/tags/nk-dyntable/BodyTemplate
+nk-dyntable-column-list: nk-font-download
+nk-dyntable-sort-filter: [removeprefix[$:/fonts/]]
+title: $:/plugins/nikorion/font-manager/dyntable/body/download
+type: text/vnd.tiddlywiki
+
+<td><$let nk-font-label={{{ [function[font-manager-lingo-text],[Fonts/Download/Hint]] [<currentRecord>removeprefix[$:/fonts/]] +[join[ ]] }}}><$button tooltip=<<nk-font-label>> aria-label=<<nk-font-label>> class="tc-btn-invisible"><$action-sendmessage $message="tm-download-file" $param="$:/core/templates/exporters/JsonFile" exportFilter={{{ [<currentRecord>format:titlelist[]] }}} filename={{{ [<currentRecord>removeprefix[$:/fonts/]addsuffix[.json]] }}}/>{{$:/core/images/download-button}}</$button></$let></td>
+<!-- Download column: the font tiddler as a JSON file, for a wiki that a drag cannot reach (another browser, another machine). -->

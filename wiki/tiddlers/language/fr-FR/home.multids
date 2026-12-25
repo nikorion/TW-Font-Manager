@@ -1,0 +1,16 @@
+title: $:/nikorion/language/fr-FR/Home/
+
+Subtitle: des polices pour votre TiddlyWiki
+Intro: Prenez une police prête à l’emploi, ou convertissez les vôtres. Chaque police devient un tiddler à glisser dans votre wiki, où il n’y a aucun plugin à installer.
+Convert/Title: Convertir une police
+Convert/Drop: Déposez ici vos fichiers TTF, OTF, WOFF ou WOFF2
+Convert/Browse: Ou choisissez-les :
+Convert/Local: La conversion se fait dans votre navigateur : aucun fichier n’est envoyé sur internet.
+Convert/Rejected: « <$text text={{$:/temp/nikorion/font-manager/rejected}}/> » n’est pas un fichier de police : il a été ignoré.
+Converted/Title: Vos polices converties
+Converted/DownloadAll: Tout télécharger
+Converted/Temporary: Ces polices disparaissent quand vous fermez ou rechargez la page. Glissez leur nom dans votre wiki, ou téléchargez-les.
+Collection/Title: Polices prêtes à l’emploi
+Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki.
+Use/Title: Utiliser la police
+Use/Text: Dans votre wiki, appelez la police par son nom, par exemple `@@font-family:"Baumans"; Votre texte@@`. La [[page d’aide|$:/plugins/nikorion/font-manager]] montre les autres façons de faire.

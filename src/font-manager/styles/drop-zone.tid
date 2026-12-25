@@ -1,0 +1,28 @@
+tags: $:/tags/Stylesheet
+title: $:/plugins/nikorion/font-manager/styles/drop-zone
+type: text/vnd.tiddlywiki
+
+\rules only html macrocallinline transcludeinline filteredtranscludeinline macrodef
+
+/* Drop zone of the online tool; every colour comes from the palette. */
+.nk-font-drop {
+	display: block;
+	padding: 2rem 1rem;
+	border: 2px dashed <<colour muted-foreground>>;
+	border-radius: 0.5rem;
+	text-align: center;
+}
+
+.nk-font-drop p {
+	margin: 0.5rem auto;
+}
+
+.nk-font-drop input[type="file"] {
+	max-width: 100%;
+}
+
+/* A solid line as well as the colour: the state does not rest on colour alone. */
+.nk-font-drop.tc-dragover {
+	border-style: solid;
+	border-color: <<colour primary>>;
+}

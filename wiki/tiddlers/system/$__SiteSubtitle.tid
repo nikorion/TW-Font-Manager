@@ -5,4 +5,4 @@ modifier: nikorion
 title: $:/SiteSubtitle
 type: text/vnd.tiddlywiki
 
-<<dev-lingo "FontsDemo/Subtitle">>
+<<dev-lingo "Home/Subtitle">>

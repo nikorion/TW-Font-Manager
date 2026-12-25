@@ -1,0 +1,16 @@
+title: $:/nikorion/language/en-GB/Home/
+
+Subtitle: fonts for your TiddlyWiki
+Intro: Take a ready-made font, or convert your own. Each font becomes a tiddler to drag onto your wiki, with no plugin to install there.
+Convert/Title: Convert a font
+Convert/Drop: Drop your TTF, OTF, WOFF or WOFF2 files here
+Convert/Browse: Or choose them:
+Convert/Local: The conversion runs in your browser: no file is sent over the internet.
+Convert/Rejected: ‘<$text text={{$:/temp/nikorion/font-manager/rejected}}/>’ is not a font file: it was ignored.
+Converted/Title: Your converted fonts
+Converted/DownloadAll: Download all
+Converted/Temporary: These fonts disappear when you close or reload the page. Drag their names onto your wiki, or download them.
+Collection/Title: Ready-made fonts
+Collection/Intro: Drag the name of a font onto your wiki, open in another window of the same browser. Otherwise, download it, then drag the file onto your wiki.
+Use/Title: Using the font
+Use/Text: In your wiki, call the font by its name, for example `@@font-family:"Baumans"; Your text@@`. The [[help page|$:/plugins/nikorion/font-manager]] shows the other ways.

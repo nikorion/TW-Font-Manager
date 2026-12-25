@@ -5,24 +5,26 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-Un plugin TiddlyWiki qui transforme les fichiers de police déposés en tiddlers de feuille de style prêts à l'emploi.
+Un utilitaire en ligne, lui-même un TiddlyWiki, qui fournit des polices pour vos wikis : 39 polices prêtes à l'emploi, et vos propres fichiers de police transformés en tiddlers.
+
+**[Ouvrir l'utilitaire](https://nikorion.github.io/TW-Font-Manager/)**
 
 ## Présentation
 
-Déposez un fichier `.woff2`/`.woff`/`.ttf`/`.otf` sur le wiki : un hook `th-importing-file` (`modules/startup.js`) le transforme en tiddler `text/css` (`$:/fonts/<name>`) tagué `$:/tags/Stylesheet`, qui embarque la police sous forme de déclaration `@font-face` en base64, puis le passe à l'écran d'import normal. Aucune requête externe, aucun fichier de police séparé à gérer. Le plugin n'embarque aucune police ; le wiki de dev (`wiki/tiddlers/system/fonts/`) et la démo en ligne contiennent une collection d'exemple.
+La page d'accueil a deux zones :
 
-## Installation
+- **Convertir une police** : déposez des fichiers `.ttf`, `.otf`, `.woff` ou `.woff2`. Chacun devient un tiddler `text/css`, `$:/fonts/<nom>`, tagué `$:/tags/Stylesheet`, qui contient la police en base64 dans une règle `@font-face`. Les fichiers TTF et OTF sont convertis en WOFF2 au passage. Tout se fait dans le navigateur ; les polices converties restent disponibles jusqu'à la fermeture ou au rechargement de la page.
+- **Polices prêtes à l'emploi** : la collection rangée dans `wiki/tiddlers/system/fonts/`.
 
-**Démo en ligne** : [https://nikorion.github.io/TW-Font-Manager/](https://nikorion.github.io/TW-Font-Manager/) — pour essayer le plugin avant de l'installer.
+Dans les deux listes, glissez le nom d'une police sur un wiki, ou téléchargez-la en fichier JSON. Le wiki qui la reçoit n'a besoin d'aucun plugin.
 
-**Depuis la bibliothèque de plugins nikorion** (TiddlyWiki propose ensuite chaque nouvelle version en mise à jour) :
+Font Manager n'est pas un plugin à installer et ne figure pas dans la bibliothèque de plugins nikorion. Son moteur, dans `src/font-manager/`, garde la structure d'un plugin parce que TiddlyWiki charge le code ainsi.
 
-1. Sur [nikorion.github.io/TW-Plugin-Library](https://nikorion.github.io/TW-Plugin-Library/), glisser le bouton **Bibliothèque de plugins nikorion** sur votre wiki (une fois par wiki).
-2. Ouvrir *Panneau de configuration → Plugins → Obtenir d'autres plugins → Ouvrir la bibliothèque de plugins*, choisir l'onglet nikorion et installer **Font Manager**.
+## Ajouter une police à la collection
 
-**À la main** : télécharger [`TW-Font-Manager-Plugin.json`](https://nikorion.github.io/TW-Font-Manager/TW-Font-Manager-Plugin.json) et le glisser-déposer sur votre wiki.
-
-Nécessite TiddlyWiki ≥ 5.2.0.
+1. Lancez `pnpm dev`, puis déposez le fichier de police sur la page d'accueil : son tiddler est écrit dans `wiki/tiddlers/system/fonts/`.
+2. Donnez au tiddler un champ `font-type` (`sans`, `serif`, `mono`, `script` ou `fantasy`) : ce champ fait passer la police de la liste des polices converties à la collection. Le champ `rank` (★ à ★★★★) est facultatif.
+3. Vérifiez que la licence de la police permet de la redistribuer, puis commitez les deux fichiers.
 
 ## Développement
 
@@ -31,10 +33,10 @@ Cloner [tw-dev](https://github.com/nikorion/tw-dev) à côté de ce dépôt : `p
 ```
 pnpm install
 pnpm dev      # wiki de dev + rechargement à chaud ; l'URL (port libre aléatoire) s'affiche au démarrage
-pnpm build    # dist/TW-Font-Manager-Plugin.json + docs/ (wiki de démo, publié par la CI)
+pnpm build    # docs/ (l'utilitaire en ligne, publié par la CI)
 ```
 
-Le wiki de dev prend le thème Folio dans les sources locales de [TW-Themes](https://github.com/nikorion/TW-Themes). La démo ne le contient pas : elle charge le thème publié à son ouverture (`demo/online-theme.tid`), et s'ouvre avec Vanilla si elle n'y parvient pas.
+Le wiki de dev prend le thème Folio dans les sources locales de [TW-Themes](https://github.com/nikorion/TW-Themes). La page en ligne ne le contient pas : elle charge le thème publié à son ouverture (`demo/online-theme.tid`), et s'ouvre avec Vanilla si elle n'y parvient pas.
 
 Les sources sont dans `src/font-manager/`.
 
@@ -44,9 +46,15 @@ Les sources sont dans `src/font-manager/`.
 |---|---|
 | `src/font-manager/plugin.info` | Métadonnées du plugin |
 | `src/font-manager/modules/startup.js` | Hook d'import des fichiers de police |
-| `wiki/tiddlers/system/fonts/` | Polices de démo, un tiddler de feuille de style `@font-face` chacune (wiki de dev et démo seulement, hors plugin) |
+| `src/font-manager/dyntable/` | Colonnes des tableaux de polices |
+| `wiki/tiddlers/Font Manager.tid` | Page d'accueil ; son texte est dans `wiki/tiddlers/language/` |
+| `wiki/tiddlers/system/fonts/` | Polices prêtes à l'emploi, un tiddler de feuille de style `@font-face` chacune |
 
 ## Historique des versions
+
+**v0.6.0 (2026-12-26)**
+
+Utilitaire en ligne au lieu d'un plugin à installer : page d'accueil avec une zone de dépôt, liste des polices converties, téléchargement de chaque police. Le fichier du plugin n'est plus publié.
 
 **v0.5.0 (2026-10-12)**
 
