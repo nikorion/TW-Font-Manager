@@ -19,11 +19,7 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 <$list filter="[<event-param>jsonindexes[]]" variable="index">
 <$let title={{{ [<event-param>jsonget<index>,[title]] }}}>
 <%if [<title>prefix[$:/fonts/]] %>
-<$action-setfield $tiddler=<<title>>
-	type={{{ [<event-param>jsonget<index>,[type]] }}}
-	tags={{{ [<event-param>jsonget<index>,[tags]] }}}
-	font-family={{{ [<event-param>jsonget<index>,[font-family]] }}}
-	text={{{ [<event-param>jsonget<index>,[text]] }}}/>
+<$list filter="[<event-param>jsonindexes<index>] -title" variable="field"><$action-setfield $tiddler=<<title>> $field=<<field>> $value={{{ [<event-param>jsonget<index>,<field>] }}}/></$list>
 <$action-listops $tiddler=<<nk-font-session>> $subfilter="[<title>]"/>
 <%else%>
 <$action-setfield $tiddler="$:/temp/nikorion/font-manager/rejected" text=<<title>>/>
@@ -56,7 +52,7 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 
 !!! <<dev-lingo "Home/Converted/Title">>
 
-<<dyntable filter="[function[nk-font-converted]]" fields="nk-font-name nk-font-sample nk-font-download" editButton="no" stateTiddler="nk-font-converted">>
+<<dyntable filter="[function[nk-font-converted]]" fields="nk-font-name nk-font-sample nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-converted">>
 
 <$button><$action-sendmessage $message="tm-download-file" $param="$:/core/templates/exporters/JsonFile" exportFilter={{{ [function[nk-font-converted]format:titlelist[]join[ ]] }}} filename="fonts.json"/>{{$:/core/images/download-button}} <<dev-lingo "Home/Converted/DownloadAll">></$button>
 
@@ -68,7 +64,11 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 
 <<dev-lingo "Home/Collection/Intro">>
 
-<<dyntable filter="[prefix[$:/fonts/]has[font-type]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-download" editButton="no" stateTiddler="nk-font-collection">>
+<<dyntable filter="[prefix[$:/fonts/]has[font-type]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection">>
+
+!! <<dev-lingo "Home/Licence/Title">>
+
+<<dev-lingo "Home/Licence/Text">>
 
 !! <<dev-lingo "Home/Use/Title">>
 

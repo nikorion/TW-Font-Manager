@@ -6,5 +6,8 @@ modifier: nikorion
 rank: ★★
 revision: 0
 tags: $:/tags/Stylesheet
+licence: SIL OFL 1.1
+licence-url: https://openfontlicense.org/
+copyright: Copyright 2010 The Lobster Project Authors (https://github.com/impallari/The-Lobster-Font), with Reserved Font Name "Lobster".
 title: $:/fonts/Lobster
 type: text/css

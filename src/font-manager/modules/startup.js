@@ -15,6 +15,7 @@ The tiddler format is the one the plugin already ships: `$:/fonts/<Name>`,
 tagged `$:/tags/Stylesheet`, holding a `@font-face` rule with a base64 data URI.
 TTF and OTF files are converted to WOFF2 on the way in (bundled WASM encoder,
 loaded lazily; `$:/config/nikorion/font-manager/convert-to-woff2`).
+The licence and the copyright notice found in the font become fields (font-info.js).
 Pure browser JS: identical behaviour standalone and client/server.
 \*/
 
@@ -24,6 +25,8 @@ exports.name = "nikorion-font-manager-import";
 exports.platforms = ["browser"];
 exports.after = ["load-modules"];
 exports.synchronous = true;
+
+const fontInfo = require("$:/plugins/nikorion/font-manager/modules/font-info.js");
 
 // Core registers these four as base64 file types (boot.js)
 const FORMATS = {
@@ -70,49 +73,50 @@ function buildFields(family, mime, format, base64) {
 	};
 }
 
+// Lazy: the encoder (about 1 MB) runs only when a font needs it
+function encoder() {
+	return require(ENCODER);
+}
+
+function warn(message, error) {
+	// eslint-disable-next-line no-console
+	console.warn("font-manager: " + message + " (" + (error && error.message || error) + ")");
+}
+
 exports.startup = function() {
 	$tw.hooks.addHook("th-importing-file", function(info) {
 		const format = FORMATS[info.type];
 		if(!format) {
 			return false;
 		}
-		const file = info.file,
-			family = familyFromFileName(file.name),
+		const family = familyFromFileName(info.file.name),
 			convert = CONVERTIBLE.indexOf(info.type) !== -1 &&
 				$tw.wiki.getTiddlerText(CONFIG_CONVERT, "yes").trim() === "yes",
 			reader = new FileReader();
 		reader.onerror = function() {
 			info.callback([]);
 		};
-		if(convert) {
-			reader.onload = function(event) {
-				const original = new Uint8Array(event.target.result),
-					asIs = function(reason) {
-						// eslint-disable-next-line no-console
-						console.warn("font-manager: " + reason);
-						return buildFields(family, info.type, format, bytesToBase64(original));
-					};
-				let encoder;
-				try {
-					encoder = require(ENCODER);
-				} catch(e) {
-					info.callback([asIs("WOFF2 conversion unavailable: " + e.message)]);
-					return;
-				}
-				encoder.compress(original).then(function(woff2) {
-					info.callback([buildFields(family, "font/woff2", "woff2", bytesToBase64(woff2))]);
-				}, function(error) {
-					info.callback([asIs("WOFF2 conversion failed (" + (error && error.message || error) + "), original kept.")]);
+		reader.onload = function(event) {
+			const original = new Uint8Array(event.target.result),
+				asIs = function() {
+					return buildFields(family, info.type, format, bytesToBase64(original));
+				},
+				licence = fontInfo.read(original, format, function(bytes) {
+					return encoder().decompress(bytes);
+				}),
+				font = !convert ? Promise.resolve(asIs()) : Promise.resolve().then(function() {
+					return encoder().compress(original);
+				}).then(function(woff2) {
+					return buildFields(family, "font/woff2", "woff2", bytesToBase64(woff2));
+				}).catch(function(error) {
+					warn("WOFF2 conversion failed, original kept", error);
+					return asIs();
 				});
-			};
-			reader.readAsArrayBuffer(file);
-		} else {
-			reader.onload = function(event) {
-				const dataUri = event.target.result;
-				info.callback([buildFields(family, info.type, format, dataUri.substring(dataUri.indexOf(",") + 1))]);
-			};
-			reader.readAsDataURL(file);
-		}
+			Promise.all([font, licence]).then(function(results) {
+				info.callback([Object.assign(results[0], results[1])]);
+			});
+		};
+		reader.readAsArrayBuffer(info.file);
 		return true;
 	});
 };

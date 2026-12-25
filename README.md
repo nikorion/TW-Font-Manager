@@ -24,7 +24,7 @@ Font Manager is not a plugin to install, and it is not in the nikorion plugin li
 
 1. Run `pnpm dev`, then drop the font file on the home page: its tiddler is written to `wiki/tiddlers/system/fonts/`.
 2. Give the tiddler a `font-type` field (`sans`, `serif`, `mono`, `script` or `fantasy`): this field moves the font from the converted list to the collection. The `rank` field (★ to ★★★★) is optional.
-3. Check that the licence of the font allows it to be redistributed, then commit the two files.
+3. Check the `licence` field, read in the font file: the font must be free to redistribute (SIL OFL, Apache…), since the page gives it away. Then commit the two files.
 
 ## Development
 
@@ -46,6 +46,7 @@ Sources are in `src/font-manager/`.
 |---|---|
 | `src/font-manager/plugin.info` | Plugin metadata |
 | `src/font-manager/modules/startup.js` | Font-file import hook |
+| `src/font-manager/modules/font-info.js` | Reads the licence and the copyright notice in a font file |
 | `src/font-manager/dyntable/` | Columns of the font tables |
 | `wiki/tiddlers/Font Manager.tid` | Home page; its text is in `wiki/tiddlers/language/` |
 | `wiki/tiddlers/system/fonts/` | Ready-made fonts, one `@font-face` stylesheet tiddler each |
@@ -54,7 +55,7 @@ Sources are in `src/font-manager/`.
 
 **v0.6.0 (2026-12-26)**
 
-Online tool instead of a plugin to install: home page with a drop zone, list of converted fonts, download of each font. The plugin file is no longer published.
+Online tool instead of a plugin to install: home page with a drop zone, list of converted fonts, licence and download of each font. The plugin file is no longer published.
 
 **v0.5.0 (2026-10-12)**
 

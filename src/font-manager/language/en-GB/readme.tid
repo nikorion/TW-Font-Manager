@@ -36,9 +36,13 @@ Some fancy text.
 
 Imported fonts are always stored as `text/css` tiddlers. This is not mandatory for a stylesheet, but with the default wikitext type TiddlyWiki would parse the very long base64 data as wikitext (which would cause slowness, and could even corrupt the font if the base64 contains a `//` sequence, read as italic markup).
 
-The type (sans, serif, mono, script, fantasy), the rank (★ to ★★★★), the licence and the source are optional fields of the font tiddler (`font-type`, `rank`, `licence`, `source`).
+The type (sans, serif, mono, script, fantasy), the rank (★ to ★★★★) and the source are optional fields of the font tiddler (`font-type`, `rank`, `source`).
 
-Before you publish a wiki that embeds a font, check that its licence allows it.
+! Licence
+
+Most font files state their licence. The conversion reads it and writes it in the font tiddler, in the fields `licence`, `licence-url` and `copyright`. Leave them there: the SIL OFL 1.1 and the Apache 2.0 licences allow you to embed the font in a wiki and to publish it, provided that these notices stay with the font.
+
+⚠️ marks a font that states another licence, or none. Before you publish a wiki that embeds it, check with its author that you may.
 
 Online font collections: [[Dafont|https://www.dafont.com/]] • [[FontLibrary|https://fontlibrary.org/]] • [[FontSquirrel|https://www.fontsquirrel.com/]] • [[Google Fonts|https://fonts.google.com/]]
 

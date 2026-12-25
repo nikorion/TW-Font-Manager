@@ -6,5 +6,8 @@ modifier: nikorion
 rank: ★★
 revision: 0
 tags: $:/tags/Stylesheet
+licence: SIL OFL 1.1
+licence-url: https://openfontlicense.org/
+copyright: Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
 title: $:/fonts/Kalam
 type: text/css

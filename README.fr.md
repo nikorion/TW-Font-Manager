@@ -24,7 +24,7 @@ Font Manager n'est pas un plugin à installer et ne figure pas dans la biblioth�
 
 1. Lancez `pnpm dev`, puis déposez le fichier de police sur la page d'accueil : son tiddler est écrit dans `wiki/tiddlers/system/fonts/`.
 2. Donnez au tiddler un champ `font-type` (`sans`, `serif`, `mono`, `script` ou `fantasy`) : ce champ fait passer la police de la liste des polices converties à la collection. Le champ `rank` (★ à ★★★★) est facultatif.
-3. Vérifiez que la licence de la police permet de la redistribuer, puis commitez les deux fichiers.
+3. Vérifiez le champ `licence`, lu dans le fichier de police : la police doit être librement redistribuable (SIL OFL, Apache…), puisque la page la distribue. Commitez ensuite les deux fichiers.
 
 ## Développement
 
@@ -46,6 +46,7 @@ Les sources sont dans `src/font-manager/`.
 |---|---|
 | `src/font-manager/plugin.info` | Métadonnées du plugin |
 | `src/font-manager/modules/startup.js` | Hook d'import des fichiers de police |
+| `src/font-manager/modules/font-info.js` | Lit la licence et la mention de droits d'auteur dans un fichier de police |
 | `src/font-manager/dyntable/` | Colonnes des tableaux de polices |
 | `wiki/tiddlers/Font Manager.tid` | Page d'accueil ; son texte est dans `wiki/tiddlers/language/` |
 | `wiki/tiddlers/system/fonts/` | Polices prêtes à l'emploi, un tiddler de feuille de style `@font-face` chacune |
@@ -54,7 +55,7 @@ Les sources sont dans `src/font-manager/`.
 
 **v0.6.0 (2026-12-26)**
 
-Utilitaire en ligne au lieu d'un plugin à installer : page d'accueil avec une zone de dépôt, liste des polices converties, téléchargement de chaque police. Le fichier du plugin n'est plus publié.
+Utilitaire en ligne au lieu d'un plugin à installer : page d'accueil avec une zone de dépôt, liste des polices converties, licence et téléchargement de chaque police. Le fichier du plugin n'est plus publié.
 
 **v0.5.0 (2026-10-12)**
 

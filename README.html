@@ -984,7 +984,7 @@
 <ol>
 <li>Run <code>pnpm dev</code>, then drop the font file on the home page: its tiddler is written to <code>wiki/tiddlers/system/fonts/</code>.</li>
 <li>Give the tiddler a <code>font-type</code> field (<code>sans</code>, <code>serif</code>, <code>mono</code>, <code>script</code> or <code>fantasy</code>): this field moves the font from the converted list to the collection. The <code>rank</code> field (★ to ★★★★) is optional.</li>
-<li>Check that the licence of the font allows it to be redistributed, then commit the two files.</li>
+<li>Check the <code>licence</code> field, read in the font file: the font must be free to redistribute (SIL OFL, Apache…), since the page gives it away. Then commit the two files.</li>
 </ol>
 <h2 id="en-development">Development<a class="ancre" href="#en-development"><span class="visuellement-cache">Link to section « Development »</span><span aria-hidden="true">#</span></a></h2>
 <p>Clone <a href="https://github.com/nikorion/tw-dev" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> <span class="mot-fin">tw-dev</span></span></a> next to this repository: <code>pnpm dev</code> runs it, and it links by itself the nikorion plugins the dev wiki loads — from clones sitting next to this one (<code>../TW-Math</code>…), so your edits to them are live, otherwise from a read-only copy it fetches from GitHub. No symlink, no <code>TIDDLYWIKI_PLUGIN_PATH</code>, no admin rights. <code>pnpm build</code> alone still needs <code>TIDDLYWIKI_PLUGIN_PATH</code>: point it to <code>../tw-dev/.state/TW-Font-Manager/plugins</code>, created by <code>pnpm dev</code>.</p>
@@ -1016,23 +1016,27 @@
 <td data-cell="1-1">Font-file import hook</td>
 </tr>
 <tr>
-<td data-cell="2-0"><code>src/font-manager/dyntable/</code></td>
-<td data-cell="2-1">Columns of the font tables</td>
+<td data-cell="2-0"><code>src/font-manager/modules/font-info.js</code></td>
+<td data-cell="2-1">Reads the licence and the copyright notice in a font file</td>
 </tr>
 <tr>
-<td data-cell="3-0"><code>wiki/tiddlers/Font Manager.tid</code></td>
-<td data-cell="3-1">Home page; its text is in <code>wiki/tiddlers/language/</code></td>
+<td data-cell="3-0"><code>src/font-manager/dyntable/</code></td>
+<td data-cell="3-1">Columns of the font tables</td>
 </tr>
 <tr>
-<td data-cell="4-0"><code>wiki/tiddlers/system/fonts/</code></td>
-<td data-cell="4-1">Ready-made fonts, one <code>@font-face</code> stylesheet tiddler each</td>
+<td data-cell="4-0"><code>wiki/tiddlers/Font Manager.tid</code></td>
+<td data-cell="4-1">Home page; its text is in <code>wiki/tiddlers/language/</code></td>
+</tr>
+<tr>
+<td data-cell="5-0"><code>wiki/tiddlers/system/fonts/</code></td>
+<td data-cell="5-1">Ready-made fonts, one <code>@font-face</code> stylesheet tiddler each</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2 id="en-version-history">Version history<a class="ancre" href="#en-version-history"><span class="visuellement-cache">Link to section « Version history »</span><span aria-hidden="true">#</span></a></h2>
 <p class="intertitre"><strong>v0.6.0 (2026-12-26)</strong></p>
-<p>Online tool instead of a plugin to install: home page with a drop zone, list of converted fonts, download of each font. The plugin file is no longer published.</p>
+<p>Online tool instead of a plugin to install: home page with a drop zone, list of converted fonts, licence and download of each font. The plugin file is no longer published.</p>
 <p class="intertitre"><strong>v0.5.0 (2026-10-12)</strong></p>
 <p>New "Fonts" tab in the plugin info panel (<code>fonts.tid</code>): a Dynamic Table listing of the installed fonts when <code>nikorion/dyntable</code> is loaded (columns in <code>dyntable/</code>), a plain list otherwise; <code>rank</code> field for star ratings.</p>
 <p class="intertitre"><strong>v0.4.0 (2026-10-11)</strong></p>
@@ -1088,7 +1092,7 @@
 <ol>
 <li>Lancez <code>pnpm dev</code>, puis déposez le fichier de police sur la page d'accueil&nbsp;: son tiddler est écrit dans <code>wiki/tiddlers/system/fonts/</code>.</li>
 <li>Donnez au tiddler un champ <code>font-type</code> (<code>sans</code>, <code>serif</code>, <code>mono</code>, <code>script</code> ou <code>fantasy</code>)&nbsp;: ce champ fait passer la police de la liste des polices converties à la collection. Le champ <code>rank</code> (★ à ★★★★) est facultatif.</li>
-<li>Vérifiez que la licence de la police permet de la redistribuer, puis commitez les deux fichiers.</li>
+<li>Vérifiez le champ <code>licence</code>, lu dans le fichier de police&nbsp;: la police doit être librement redistribuable (SIL OFL, Apache…), puisque la page la distribue. Commitez ensuite les deux fichiers.</li>
 </ol>
 <h2 id="fr-développement">Développement<a class="ancre" href="#fr-développement"><span class="visuellement-cache">Lien vers la section « Développement »</span><span aria-hidden="true">#</span></a></h2>
 <p>Cloner <a href="https://github.com/nikorion/tw-dev" class="externe avec-fin" rel="noopener"><span class="icone-mot"><svg class="icone-marque" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg> <span class="mot-fin">tw-dev</span></span></a> à côté de ce dépôt : <code>pnpm dev</code> l'exécute, et il relie lui-même les plugins nikorion que charge le wiki de dev — depuis les clones placés à côté de celui-ci (<code>../TW-Math</code>…), pour que vos modifications y soient prises en direct, sinon depuis une copie en lecture seule qu'il récupère sur GitHub. Ni lien symbolique, ni <code>TIDDLYWIKI_PLUGIN_PATH</code>, ni droits administrateur. Seul <code>pnpm build</code> a encore besoin de <code>TIDDLYWIKI_PLUGIN_PATH</code> : le faire pointer sur <code>../tw-dev/.state/TW-Font-Manager/plugins</code>, créé par <code>pnpm dev</code>.</p>
@@ -1120,23 +1124,27 @@
 <td data-cell="1-1">Hook d'import des fichiers de police</td>
 </tr>
 <tr>
-<td data-cell="2-0"><code>src/font-manager/dyntable/</code></td>
-<td data-cell="2-1">Colonnes des tableaux de polices</td>
+<td data-cell="2-0"><code>src/font-manager/modules/font-info.js</code></td>
+<td data-cell="2-1">Lit la licence et la mention de droits d'auteur dans un fichier de police</td>
 </tr>
 <tr>
-<td data-cell="3-0"><code>wiki/tiddlers/Font Manager.tid</code></td>
-<td data-cell="3-1">Page d'accueil ; son texte est dans <code>wiki/tiddlers/language/</code></td>
+<td data-cell="3-0"><code>src/font-manager/dyntable/</code></td>
+<td data-cell="3-1">Colonnes des tableaux de polices</td>
 </tr>
 <tr>
-<td data-cell="4-0"><code>wiki/tiddlers/system/fonts/</code></td>
-<td data-cell="4-1">Polices prêtes à l'emploi, un tiddler de feuille de style <code>@font-face</code> chacune</td>
+<td data-cell="4-0"><code>wiki/tiddlers/Font Manager.tid</code></td>
+<td data-cell="4-1">Page d'accueil ; son texte est dans <code>wiki/tiddlers/language/</code></td>
+</tr>
+<tr>
+<td data-cell="5-0"><code>wiki/tiddlers/system/fonts/</code></td>
+<td data-cell="5-1">Polices prêtes à l'emploi, un tiddler de feuille de style <code>@font-face</code> chacune</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2 id="fr-historique-des-versions">Historique des versions<a class="ancre" href="#fr-historique-des-versions"><span class="visuellement-cache">Lien vers la section « Historique des versions »</span><span aria-hidden="true">#</span></a></h2>
 <p class="intertitre"><strong>v0.6.0 (2026-12-26)</strong></p>
-<p>Utilitaire en ligne au lieu d'un plugin à installer&nbsp;: page d'accueil avec une zone de dépôt, liste des polices converties, téléchargement de chaque police. Le fichier du plugin n'est plus publié.</p>
+<p>Utilitaire en ligne au lieu d'un plugin à installer&nbsp;: page d'accueil avec une zone de dépôt, liste des polices converties, licence et téléchargement de chaque police. Le fichier du plugin n'est plus publié.</p>
 <p class="intertitre"><strong>v0.5.0 (2026-10-12)</strong></p>
 <p>Nouvel onglet « Polices » dans le panneau d'info du plugin (<code>fonts.tid</code>) : un tableau Dynamic Table des polices installées quand <code>nikorion/dyntable</code> est chargé (colonnes dans <code>dyntable/</code>), une simple liste sinon ; champ <code>rank</code> pour les étoiles.</p>
 <p class="intertitre"><strong>v0.4.0 (2026-10-11)</strong></p>

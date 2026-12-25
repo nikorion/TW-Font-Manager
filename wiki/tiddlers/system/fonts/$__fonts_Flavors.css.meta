@@ -6,5 +6,8 @@ modifier: nikorion
 rank: ★
 revision: 0
 tags: $:/tags/Stylesheet
+licence: SIL OFL 1.1
+licence-url: https://openfontlicense.org/
+copyright: Copyright (c) 2011 by Font Diner, Inc DBA Sideshow (diner@fontdiner.com) with Reseved Font Name "Flavors"
 title: $:/fonts/Flavors
 type: text/css

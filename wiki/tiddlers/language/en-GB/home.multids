@@ -12,5 +12,7 @@ Converted/DownloadAll: Download all
 Converted/Temporary: These fonts disappear when you close or reload the page. Drag their names onto your wiki, or download them.
 Collection/Title: Ready-made fonts
 Collection/Intro: Drag the name of a font onto your wiki, open in another window of the same browser. Otherwise, download it, then drag the file onto your wiki.
+Licence/Title: Licences
+Licence/Text: The licence comes from the font file. SIL OFL 1.1 and Apache 2.0 allow you to publish a wiki that embeds the font, provided that the licence and copyright notices stay with it: they are fields of the font tiddler. ⚠️ marks a font with another licence, or none stated: check with its author before you publish.
 Use/Title: Using the font
 Use/Text: In your wiki, call the font by its name, for example `@@font-family:"Baumans"; Your text@@`. The [[help page|$:/plugins/nikorion/font-manager]] shows the other ways.

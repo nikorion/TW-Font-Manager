@@ -12,5 +12,7 @@ Converted/DownloadAll: Tout télécharger
 Converted/Temporary: Ces polices disparaissent quand vous fermez ou rechargez la page. Glissez leur nom dans votre wiki, ou téléchargez-les.
 Collection/Title: Polices prêtes à l’emploi
 Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki.
+Licence/Title: Licences
+Licence/Text: La licence vient du fichier de police. La SIL OFL 1.1 et l’Apache 2.0 permettent de publier un wiki qui intègre la police, à condition que les mentions de licence et de droits d’auteur restent avec elle : ce sont des champs du tiddler. ⚠️ signale une police dont la licence est différente ou non indiquée : vérifiez auprès de son auteur avant de publier.
 Use/Title: Utiliser la police
 Use/Text: Dans votre wiki, appelez la police par son nom, par exemple `@@font-family:"Baumans"; Votre texte@@`. La [[page d’aide|$:/plugins/nikorion/font-manager]] montre les autres façons de faire.

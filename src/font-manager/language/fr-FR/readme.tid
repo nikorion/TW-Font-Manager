@@ -36,9 +36,13 @@ Un texte fantaisie.
 
 Les polices importées sont toujours enregistrées en tiddlers `text/css`. Ce n’est pas obligatoire pour une feuille de style, mais avec le type wikitext par défaut, TiddlyWiki analyserait les très longues données base64 comme du wikitexte (ce qui provoquerait des lenteurs, voire corromprait la police si le base64 contient une séquence `//`, lue comme du balisage d’italique).
 
-Le type (sans, serif, mono, script, fantasy), le rang (★ à ★★★★), la licence et la source sont des champs facultatifs du tiddler de police (`font-type`, `rank`, `licence`, `source`).
+Le type (sans, serif, mono, script, fantasy), le rang (★ à ★★★★) et la source sont des champs facultatifs du tiddler de police (`font-type`, `rank`, `source`).
 
-Avant de publier un wiki qui intègre une police, vérifiez que sa licence le permet.
+! Licence
+
+La plupart des fichiers de police indiquent leur licence. La conversion la lit et l’écrit dans le tiddler de police, dans les champs `licence`, `licence-url` et `copyright`. Laissez-les en place : les licences SIL OFL 1.1 et Apache 2.0 permettent d’intégrer la police à un wiki et de le publier, à condition que ces mentions restent avec elle.
+
+⚠️ signale une police qui indique une autre licence, ou aucune. Avant de publier un wiki qui l’intègre, vérifiez auprès de son auteur que vous en avez le droit.
 
 Exemples de collections en ligne de polices : [[Dafont|https://www.dafont.com/fr/]] • [[FontLibrary|https://fontlibrary.org/]] • [[FontSquirrel|https://www.fontsquirrel.com/]] • [[Google Fonts|https://fonts.google.com/]]
 

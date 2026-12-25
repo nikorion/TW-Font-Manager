@@ -6,5 +6,8 @@ modifier: nikorion
 rank: ★★★
 revision: 0
 tags: $:/tags/Stylesheet
+licence: SIL OFL 1.1
+licence-url: https://openfontlicense.org/
+copyright: Copyright 2020 The Grenze Gotisch Project Authors (https://github.com/Omnibus-Type/Grenze-Gotisch)
 title: $:/fonts/GrenzeGotisch
 type: text/css

@@ -6,5 +6,8 @@ modifier: nikorion
 rank: ★★
 revision: 0
 tags: $:/tags/Stylesheet
+licence: SIL OFL 1.1
+licence-url: https://openfontlicense.org/
+copyright: Copyright (c) 2015 Lipi Raval (raval.lipi@gmail.com)
 title: $:/fonts/Mogra
 type: text/css
