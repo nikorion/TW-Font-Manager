@@ -68,6 +68,26 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 
 <<dyntable filter="[prefix[$:/fonts/]has[font-type]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection">>
 
+!! <<dev-lingo "Home/Private/Title">>
+
+<<dev-lingo "Home/Private/Intro">>
+
+|!<<dev-lingo "Home/Private/Font">> |!<<dev-lingo "Home/Private/Author">> |!<<dev-lingo "Home/Private/Terms">> |
+|[[Alienator|https://www.dafont.com/alienator.font]] |Cosmonaut Fonts |<<dev-lingo "Home/Private/Personal">> |
+|[[Awe|https://www.dafont.com/awe.font]] |dawnland |<<dev-lingo "Home/Private/Personal">> |
+|[[Brownie|https://www.dafont.com/brownie.font]] |nemk |<<dev-lingo "Home/Private/Personal">> |
+|[[Damgram|https://www.dafont.com/damgram.font]] |Ekkehard Beck |<<dev-lingo "Home/Private/Free">> |
+|[[Dragons|https://www.dafont.com/dragons.font]] |House of Lime |<<dev-lingo "Home/Private/Personal">> |
+|[[Glaukous|https://www.fontspace.com/glaukous-font-f376]] |Apostrophic Lab |<<dev-lingo "Home/Private/Free">> |
+|[[Hatove|https://www.dafont.com/hatove.font]] |Baptiste Pitasi |<<dev-lingo "Home/Private/Personal">> |
+|[[JB Rond|https://www.dafont.com/jbrond.font]] |JBFoundry |<<dev-lingo "Home/Private/Personal">> |
+|[[JMH Wulfila|https://www.fontspace.com/jmh-wulfila-font-f28956]] |Jorge Morón |<<dev-lingo "Home/Private/NonCommercial">> |
+|[[Monsterocity|https://www.dafont.com/monsterocity.font]] |Alicia Souza |<<dev-lingo "Home/Private/Personal">> |
+|[[Primitive Heart|https://www.dafont.com/primitive-heart.font]] |weknow |<<dev-lingo "Home/Private/Donation">> |
+|[[Zillaroonies|https://www.dafont.com/zillaroonies.font]] |Zillah |<<dev-lingo "Home/Private/Free">> |
+
+<<dev-lingo "Home/Private/How">>
+
 !! <<dev-lingo "Home/Sites/Title">>
 
 <<dev-lingo "Home/Sites/Intro">>

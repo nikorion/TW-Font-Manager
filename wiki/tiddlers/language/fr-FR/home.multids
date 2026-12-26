@@ -13,6 +13,16 @@ Converted/DownloadAll: Tout télécharger
 Converted/Temporary: Ces polices disparaissent quand vous fermez ou rechargez la page. Glissez leur nom dans votre wiki, ou téléchargez-les.
 Collection/Title: Polices prêtes à l’emploi
 Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki.
+Private/Title: Pour un wiki privé
+Private/Intro: Ces polices sont gratuites, mais leur auteur n’en autorise pas la diffusion, ou n’en parle pas. Cette page ne donne donc que leur lien. Gardez-les pour un wiki qui n’est ni public ni en ligne.
+Private/How: Suivez le lien, téléchargez la police et extrayez le fichier ZIP. Déposez ensuite le fichier de police dans la zone en haut de cette page. Lisez d’abord les conditions fournies avec la police.
+Private/Font: Police
+Private/Author: Auteur
+Private/Terms: Conditions
+Private/Personal: usage personnel
+Private/NonCommercial: usage non commercial
+Private/Donation: don demandé
+Private/Free: usage gratuit, diffusion non mentionnée
 Sites/Title: Où trouver des polices que vous pouvez partager
 Sites/Intro: Les deux premiers sont de loin les plus fournis, avec environ 2 000 et 2 500 familles de polices.
 Sites/Google: [[Google Fonts|https://fonts.google.com/]] : toutes ses polices peuvent être redistribuées, selon les conditions de leur licence.
