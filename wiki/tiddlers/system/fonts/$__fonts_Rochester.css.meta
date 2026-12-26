@@ -9,5 +9,7 @@ tags: $:/tags/Stylesheet
 licence: Apache 2.0
 licence-url: https://www.apache.org/licenses/LICENSE-2.0
 copyright: Copyright (c) 2010 by Font Diner, Inc DBA Sideshow. All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html
+source: Google Fonts
+source-url: https://fonts.google.com/specimen/Rochester
 title: $:/fonts/Rochester
 type: text/css

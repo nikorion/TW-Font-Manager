@@ -28,6 +28,8 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 </$list>
 \end
 
+\procedure nk-font-terms(key) <span class="nk-font-terms"><span aria-hidden="true"><$text text={{{ [[$:/plugins/nikorion/font-manager/terms/]addsuffix<key>get[text]] }}}/></span><span><$transclude $variable="dev-lingo" title={{{ [[Home/Private/]addsuffix<key>] }}}/></span></span>
+
 <<dev-lingo "Home/Intro">>
 
 !! <<dev-lingo "Home/Convert/Title">>
@@ -73,29 +75,29 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 <<dev-lingo "Home/Private/Intro">>
 
 |!<<dev-lingo "Home/Private/Font">> |!<<dev-lingo "Home/Private/Author">> |!<<dev-lingo "Home/Private/Terms">> |
-|[[Alienator|https://www.dafont.com/alienator.font]] |Cosmonaut Fonts |<<dev-lingo "Home/Private/Personal">> |
-|[[Awe|https://www.dafont.com/awe.font]] |dawnland |<<dev-lingo "Home/Private/Personal">> |
-|[[Brownie|https://www.dafont.com/brownie.font]] |nemk |<<dev-lingo "Home/Private/Personal">> |
-|[[Damgram|https://www.dafont.com/damgram.font]] |Ekkehard Beck |<<dev-lingo "Home/Private/Free">> |
-|[[Delightful Lil Dragons|https://www.dafont.com/delightful-lil-drag.font]] |Darrian |<<dev-lingo "Home/Private/Free">> |
-|[[Devils|https://www.dafont.com/devils.font]] |Manfred Klein |<<dev-lingo "Home/Private/Restricted">> |
-|[[Dragons|https://www.dafont.com/dragons.font]] |House of Lime |<<dev-lingo "Home/Private/Personal">> |
-|[[Fabulous|https://www.dafont.com/fabulous-mk.font]] |Manfred Klein |<<dev-lingo "Home/Private/Restricted">> |
-|[[FireFight BB|https://www.fontspace.com/fire-fight-bb-font-f6938]] |Blambot |<<dev-lingo "Home/Private/NoEmbedding">> |
-|[[Glaukous|https://www.fontspace.com/glaukous-font-f376]] |Apostrophic Lab |<<dev-lingo "Home/Private/Free">> |
-|[[Great Victorian|https://www.dafont.com/great-victorian.font]] |Dharma Type |<<dev-lingo "Home/Private/NoSharing">> |
-|[[Hatove|https://www.dafont.com/hatove.font]] |Baptiste Pitasi |<<dev-lingo "Home/Private/Personal">> |
-|[[JB Rond|https://www.dafont.com/jbrond.font]] |JBFoundry |<<dev-lingo "Home/Private/Personal">> |
-|[[Jhiaxus|https://www.dafont.com/jhiaxus.font]] |Pixel Sagas |<<dev-lingo "Home/Private/Personal">> |
-|[[JMH Wulfila|https://www.fontspace.com/jmh-wulfila-font-f28956]] |Jorge Morón |<<dev-lingo "Home/Private/NonCommercial">> |
-|[[Monsterocity|https://www.dafont.com/monsterocity.font]] |Alicia Souza |<<dev-lingo "Home/Private/Personal">> |
-|[[Ornament|https://www.myfonts.com/fonts/paratype/ornament/]] |ParaType |<<dev-lingo "Home/Private/Paid">> |
-|[[Primitive Heart|https://www.dafont.com/primitive-heart.font]] |weknow |<<dev-lingo "Home/Private/Donation">> |
-|[[Rosslaire|https://www.infinitype.com/en/rosslaire]] |SoftMaker |<<dev-lingo "Home/Private/Paid">> |
-|[[Terminator Real NFI|https://www.fontspace.com/terminator-real-nfi-font-f11476]] |Norfok |<<dev-lingo "Home/Private/NonCommercial">> |
-|[[Yank|https://www.fontspace.com/yank-font-f1425]] |Cumberland Fontworks |<<dev-lingo "Home/Private/Personal">> |
-|[[Zapfino Extra Ornaments|https://www.myfonts.com/collections/zapfino-extra-font-linotype]] |Linotype |<<dev-lingo "Home/Private/Paid">> |
-|[[Zillaroonies|https://www.dafont.com/zillaroonies.font]] |Zillah |<<dev-lingo "Home/Private/Free">> |
+|[[Alienator|https://www.dafont.com/alienator.font]] |Cosmonaut Fonts |<<nk-font-terms Personal>> |
+|[[Awe|https://www.dafont.com/awe.font]] |dawnland |<<nk-font-terms Personal>> |
+|[[Brownie|https://www.dafont.com/brownie.font]] |nemk |<<nk-font-terms Personal>> |
+|[[Damgram|https://www.dafont.com/damgram.font]] |Ekkehard Beck |<<nk-font-terms Free>> |
+|[[Delightful Lil Dragons|https://www.dafont.com/delightful-lil-drag.font]] |Darrian |<<nk-font-terms Free>> |
+|[[Devils|https://www.dafont.com/devils.font]] |Manfred Klein |<<nk-font-terms Restricted>> |
+|[[Dragons|https://www.dafont.com/dragons.font]] |House of Lime |<<nk-font-terms Personal>> |
+|[[Fabulous|https://www.dafont.com/fabulous-mk.font]] |Manfred Klein |<<nk-font-terms Restricted>> |
+|[[FireFight BB|https://www.fontspace.com/fire-fight-bb-font-f6938]] |Blambot |<<nk-font-terms NoEmbedding>> |
+|[[Glaukous|https://www.fontspace.com/glaukous-font-f376]] |Apostrophic Lab |<<nk-font-terms Free>> |
+|[[Great Victorian|https://www.dafont.com/great-victorian.font]] |Dharma Type |<<nk-font-terms NoSharing>> |
+|[[Hatove|https://www.dafont.com/hatove.font]] |Baptiste Pitasi |<<nk-font-terms Personal>> |
+|[[JB Rond|https://www.dafont.com/jbrond.font]] |JBFoundry |<<nk-font-terms Personal>> |
+|[[Jhiaxus|https://www.dafont.com/jhiaxus.font]] |Pixel Sagas |<<nk-font-terms Personal>> |
+|[[JMH Wulfila|https://www.fontspace.com/jmh-wulfila-font-f28956]] |Jorge Morón |<<nk-font-terms NonCommercial>> |
+|[[Monsterocity|https://www.dafont.com/monsterocity.font]] |Alicia Souza |<<nk-font-terms Personal>> |
+|[[Ornament|https://www.myfonts.com/fonts/paratype/ornament/]] |ParaType |<<nk-font-terms Paid>> |
+|[[Primitive Heart|https://www.dafont.com/primitive-heart.font]] |weknow |<<nk-font-terms Donation>> |
+|[[Rosslaire|https://www.infinitype.com/en/rosslaire]] |SoftMaker |<<nk-font-terms Paid>> |
+|[[Terminator Real NFI|https://www.fontspace.com/terminator-real-nfi-font-f11476]] |Norfok |<<nk-font-terms NonCommercial>> |
+|[[Yank|https://www.fontspace.com/yank-font-f1425]] |Cumberland Fontworks |<<nk-font-terms Personal>> |
+|[[Zapfino Extra Ornaments|https://www.myfonts.com/collections/zapfino-extra-font-linotype]] |Linotype |<<nk-font-terms Paid>> |
+|[[Zillaroonies|https://www.dafont.com/zillaroonies.font]] |Zillah |<<nk-font-terms Free>> |
 
 <<dev-lingo "Home/Private/How">>
 

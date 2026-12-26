@@ -12,7 +12,7 @@ Converted/Title: Vos polices converties
 Converted/DownloadAll: Tout télécharger
 Converted/Temporary: Ces polices disparaissent quand vous fermez ou rechargez la page. Glissez leur nom dans votre wiki, ou téléchargez-les.
 Collection/Title: Polices prêtes à l’emploi
-Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki.
+Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki. Le site qui publie chaque police figure sous sa licence.
 Private/Title: Pour un wiki privé
 Private/Intro: Les auteurs de ces polices n’en autorisent pas la libre diffusion, ou n’en parlent pas. Cette page ne donne donc que leur lien. Gardez-les pour un wiki qui n’est ni public ni en ligne.
 Private/How: Suivez le lien, téléchargez la police et extrayez le fichier ZIP. Déposez ensuite le fichier de police dans la zone en haut de cette page. Lisez d’abord les conditions fournies avec la police.
@@ -36,6 +36,6 @@ Sites/Collletttivo: [[Collletttivo|https://www.collletttivo.it/]] : une petite 
 Sites/DaFont: [[DaFont|https://www.dafont.com/top.php?l%5B%5D=10]], avec son filtre « Public domain / GPL / OFL » déjà activé : beaucoup de polices de titre. Le site précise que cette mention est indicative : lisez le fichier fourni avec la police.
 Sites/Warning: Sur d’autres sites, et ailleurs sur DaFont, « 100 % gratuit » veut dire en général libre d’utilisation, pas libre de diffusion.
 Licence/Title: Licences
-Licence/Text: La licence vient du fichier de police ou de son auteur. Les licences SIL OFL 1.1, Apache 2.0, CC0 et CC BY-SA permettent de publier un wiki qui intègre la police, à condition que les mentions de licence et de droits d’auteur restent avec elle : ce sont des champs du tiddler. ⚠️ signale une police aux conditions différentes ou non indiquées : suivez le lien de la licence, ou survolez-le, pour les lire avant de publier. Les polices prêtes à l’emploi marquées ⚠️ peuvent être partagées, mais la plupart sont réservées à un usage non commercial, et leurs fichiers ne doivent pas être modifiés.
+Licence/Text: La licence vient du fichier de police ou de son auteur. Les licences SIL OFL 1.1, Apache 2.0, CC0 et CC BY-SA permettent de publier un wiki qui intègre la police, à condition que les mentions de licence et de droits d’auteur restent avec elle : ce sont des champs du tiddler. ✅ signale ces licences. Tout autre symbole signale des conditions différentes ou non indiquées : suivez le lien de la licence, ou survolez-le, pour les lire avant de publier. Les polices prêtes à l’emploi qui ont un autre symbole peuvent aussi être partagées, mais la plupart sont réservées à un usage non commercial, et leurs fichiers ne doivent pas être modifiés.
 Use/Title: Utiliser la police
 Use/Text: Dans votre wiki, appelez la police par son nom, par exemple `@@font-family:"Baumans"; Votre texte@@`. La [[page d’aide|$:/plugins/nikorion/font-manager]] montre les autres façons de faire.

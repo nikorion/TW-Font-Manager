@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/font-manager/language/fr-FR/history
 type: text/vnd.tiddlywiki
 
+* ''0.7.3'' (2026-12-26) -- Les polices prêtes à l’emploi indiquent le site qui les publie, sous la licence. Un emoji distingue les conditions de chaque police dans tous les tableaux.
 * ''0.7.2'' (2026-12-26) -- 11 liens de plus dans ''Pour un wiki privé'', dont des polices payantes.
 * ''0.7.1'' (2026-12-26) -- Nouvelle section ''Pour un wiki privé'' : les liens de 12 polices gratuites que cette page n’a pas le droit de diffuser.
 * ''0.7.0'' (2026-12-26) -- 10 polices prêtes à l’emploi en plus, chacune avec une autorisation écrite de diffusion. Un avertissement près de la zone de dépôt sur les polices destinées à un wiki public, et une liste de sites où trouver des polices à partager. Les licences CC0 et CC BY-SA sont reconnues ; les autres conditions se lisent sur la licence de la police.

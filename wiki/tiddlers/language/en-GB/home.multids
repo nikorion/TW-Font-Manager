@@ -12,7 +12,7 @@ Converted/Title: Your converted fonts
 Converted/DownloadAll: Download all
 Converted/Temporary: These fonts disappear when you close or reload the page. Drag their names onto your wiki, or download them.
 Collection/Title: Ready-made fonts
-Collection/Intro: Drag the name of a font onto your wiki, open in another window of the same browser. Otherwise, download it, then drag the file onto your wiki.
+Collection/Intro: Drag the name of a font onto your wiki, open in another window of the same browser. Otherwise, download it, then drag the file onto your wiki. The site that publishes each font is given under its licence.
 Private/Title: For a private wiki
 Private/Intro: The authors of these fonts do not allow everyone to share them, or do not mention it. This page only links to them. Keep them for a wiki that is neither public nor online.
 Private/How: Follow the link, download the font and extract the ZIP file. Then drop the font file into the zone at the top of this page. Read the terms that come with the font first.
@@ -36,6 +36,6 @@ Sites/Collletttivo: [[Collletttivo|https://www.collletttivo.it/]]: a small colle
 Sites/DaFont: [[DaFont|https://www.dafont.com/top.php?l%5B%5D=10]], with its “Public domain / GPL / OFL” filter already on: many display fonts. The site itself calls this label an indication: read the file that comes with the font.
 Sites/Warning: On other sites, and elsewhere on DaFont, “100% free” usually means free to use, not free to share.
 Licence/Title: Licences
-Licence/Text: The licence comes from the font file or from its author. SIL OFL 1.1, Apache 2.0, CC0 and CC BY-SA allow you to publish a wiki that embeds the font, provided that the licence and copyright notices stay with it: they are fields of the font tiddler. ⚠️ marks a font with other terms, or none stated: follow the licence link, or hover over it, to read them before you publish. The ready-made fonts marked ⚠️ may be shared, but most are for non-commercial use only, and their files must stay unmodified.
+Licence/Text: The licence comes from the font file or from its author. SIL OFL 1.1, Apache 2.0, CC0 and CC BY-SA allow you to publish a wiki that embeds the font, provided that the licence and copyright notices stay with it: they are fields of the font tiddler. ✅ marks these licences. Any other symbol marks other terms, or none stated: follow the licence link, or hover over it, to read them before you publish. The ready-made fonts with another symbol may be shared too, but most are for non-commercial use only, and their files must stay unmodified.
 Use/Title: Using the font
 Use/Text: In your wiki, call the font by its name, for example `@@font-family:"Baumans"; Your text@@`. The [[help page|$:/plugins/nikorion/font-manager]] shows the other ways.

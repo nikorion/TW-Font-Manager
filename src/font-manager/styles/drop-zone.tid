@@ -21,6 +21,18 @@ type: text/vnd.tiddlywiki
 	max-width: 100%;
 }
 
+/* Terms of a font: an emoji, always followed by its text. */
+.nk-font-terms {
+	display: flex;
+	gap: 0.5em;
+	align-items: flex-start;
+}
+
+/* A short licence name or site name stays on one line. */
+.nk-font-nowrap {
+	white-space: nowrap;
+}
+
 /* A solid line as well as the colour: the state does not rest on colour alone. */
 .nk-font-drop.tc-dragover {
 	border-style: solid;
