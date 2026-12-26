@@ -53,6 +53,10 @@ Sources are in `src/font-manager/`.
 
 ## Version history
 
+**v0.7.2 (2026-12-26)**
+
+11 more links in “For a private wiki”, including paid fonts.
+
 **v0.7.1 (2026-12-26)**
 
 “For a private wiki” section: links to 12 fonts that are free to use but may not be shared, so their files are not in this repository.

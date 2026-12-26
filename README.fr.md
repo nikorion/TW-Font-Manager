@@ -53,6 +53,10 @@ Les sources sont dans `src/font-manager/`.
 
 ## Historique des versions
 
+**v0.7.2 (2026-12-26)**
+
+11 liens de plus dans « Pour un wiki privé », dont des polices payantes.
+
 **v0.7.1 (2026-12-26)**
 
 Section « Pour un wiki privé » : liens vers 12 polices gratuites dont la diffusion n'est pas autorisée ; leurs fichiers ne sont donc pas dans ce dépôt.
