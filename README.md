@@ -53,6 +53,10 @@ Sources are in `src/font-manager/`.
 
 ## Version history
 
+**v0.7.4 (2026-12-26)**
+
+Ready-made fonts in two tables, Google Fonts and other sites (`source` field); links to paid fonts removed.
+
 **v0.7.3 (2026-12-26)**
 
 Site that publishes each ready-made font, shown under its licence (`source` and `source-url` fields, to fill in by hand for a new font); emoji for each kind of terms in every table (`src/font-manager/terms.multids`).

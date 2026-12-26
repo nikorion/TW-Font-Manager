@@ -68,7 +68,13 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 
 <<dev-lingo "Home/Collection/Intro">>
 
-<<dyntable filter="[prefix[$:/fonts/]has[font-type]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection">>
+!!! Google Fonts
+
+<<dyntable filter="[prefix[$:/fonts/]has[font-type]source[Google Fonts]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection-google">>
+
+!!! <<dev-lingo "Home/Collection/Others">>
+
+<<dyntable filter="[prefix[$:/fonts/]has[font-type]!source[Google Fonts]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection-others">>
 
 !! <<dev-lingo "Home/Private/Title">>
 
@@ -91,12 +97,9 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 |[[Jhiaxus|https://www.dafont.com/jhiaxus.font]] |Pixel Sagas |<<nk-font-terms Personal>> |
 |[[JMH Wulfila|https://www.fontspace.com/jmh-wulfila-font-f28956]] |Jorge Morón |<<nk-font-terms NonCommercial>> |
 |[[Monsterocity|https://www.dafont.com/monsterocity.font]] |Alicia Souza |<<nk-font-terms Personal>> |
-|[[Ornament|https://www.myfonts.com/fonts/paratype/ornament/]] |ParaType |<<nk-font-terms Paid>> |
 |[[Primitive Heart|https://www.dafont.com/primitive-heart.font]] |weknow |<<nk-font-terms Donation>> |
-|[[Rosslaire|https://www.infinitype.com/en/rosslaire]] |SoftMaker |<<nk-font-terms Paid>> |
 |[[Terminator Real NFI|https://www.fontspace.com/terminator-real-nfi-font-f11476]] |Norfok |<<nk-font-terms NonCommercial>> |
 |[[Yank|https://www.fontspace.com/yank-font-f1425]] |Cumberland Fontworks |<<nk-font-terms Personal>> |
-|[[Zapfino Extra Ornaments|https://www.myfonts.com/collections/zapfino-extra-font-linotype]] |Linotype |<<nk-font-terms Paid>> |
 |[[Zillaroonies|https://www.dafont.com/zillaroonies.font]] |Zillah |<<nk-font-terms Free>> |
 
 <<dev-lingo "Home/Private/How">>

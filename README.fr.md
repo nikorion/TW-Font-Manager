@@ -53,6 +53,10 @@ Les sources sont dans `src/font-manager/`.
 
 ## Historique des versions
 
+**v0.7.4 (2026-12-26)**
+
+Polices prêtes à l'emploi en deux tableaux, Google Fonts et autres sites (champ `source`) ; liens vers les polices payantes retirés.
+
 **v0.7.3 (2026-12-26)**
 
 Site qui publie chaque police prête à l'emploi, affiché sous sa licence (champs `source` et `source-url`, à remplir à la main pour une nouvelle police) ; emoji pour chaque sorte de conditions dans tous les tableaux (`src/font-manager/terms.multids`).

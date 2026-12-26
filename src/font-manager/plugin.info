@@ -4,7 +4,7 @@
   "description": "Engine of the online font tool: dropped font files become self-contained stylesheet tiddlers",
   "author": "nikorion",
   "source": "https://github.com/nikorion/TW-Font-Manager",
-  "version": "0.7.3",
+  "version": "0.7.4",
   "stability": "STABILITY_1_EXPERIMENTAL",
   "core-version": ">=5.2.0",
   "type": "application/json",

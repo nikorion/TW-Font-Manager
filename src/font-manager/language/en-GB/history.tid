@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/font-manager/language/en-GB/history
 type: text/vnd.tiddlywiki
 
+* ''0.7.4'' (2026-12-26) -- The ready-made fonts from Google Fonts have their own table. The links to 3 paid fonts are gone.
 * ''0.7.3'' (2026-12-26) -- The ready-made fonts show the site that publishes them, under the licence. An emoji marks the terms of each font in every table.
 * ''0.7.2'' (2026-12-26) -- 11 more links in ''For a private wiki'', including paid fonts.
 * ''0.7.1'' (2026-12-26) -- New ''For a private wiki'' section: links to 12 fonts that are free to use but that this page may not share.

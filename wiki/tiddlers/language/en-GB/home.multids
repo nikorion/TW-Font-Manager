@@ -12,6 +12,7 @@ Converted/Title: Your converted fonts
 Converted/DownloadAll: Download all
 Converted/Temporary: These fonts disappear when you close or reload the page. Drag their names onto your wiki, or download them.
 Collection/Title: Ready-made fonts
+Collection/Others: Other sites
 Collection/Intro: Drag the name of a font onto your wiki, open in another window of the same browser. Otherwise, download it, then drag the file onto your wiki. The site that publishes each font is given under its licence.
 Private/Title: For a private wiki
 Private/Intro: The authors of these fonts do not allow everyone to share them, or do not mention it. This page only links to them. Keep them for a wiki that is neither public nor online.
@@ -26,7 +27,6 @@ Private/Free: free use, sharing not mentioned
 Private/NoSharing: free use, sharing not allowed
 Private/Restricted: free private use, sharing restricted
 Private/NoEmbedding: non-commercial use, embedding not allowed
-Private/Paid: paid font
 Sites/Title: Where to find fonts you may share
 Sites/Intro: The first two are by far the largest, with about 2,000 and 2,500 font families.
 Sites/Google: [[Google Fonts|https://fonts.google.com/]]: all its fonts may be redistributed, under the terms of their licence.
