@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-An online tool, itself a TiddlyWiki, that provides fonts for your wikis: 36 ready-made ones, and your own font files turned into tiddlers.
+An online tool, itself a TiddlyWiki, that provides fonts for your wikis: 37 ready-made ones, and your own font files turned into tiddlers.
 
 **[Open the tool](https://nikorion.github.io/TW-Font-Manager/)**
 

@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-Un utilitaire en ligne, lui-même un TiddlyWiki, qui fournit des polices pour vos wikis : 36 polices prêtes à l'emploi, et vos propres fichiers de police transformés en tiddlers.
+Un utilitaire en ligne, lui-même un TiddlyWiki, qui fournit des polices pour vos wikis : 37 polices prêtes à l'emploi, et vos propres fichiers de police transformés en tiddlers.
 
 **[Ouvrir l'utilitaire](https://nikorion.github.io/TW-Font-Manager/)**
 
