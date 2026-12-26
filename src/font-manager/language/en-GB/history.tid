@@ -1,6 +1,7 @@
 title: $:/plugins/nikorion/font-manager/language/en-GB/history
 type: text/vnd.tiddlywiki
 
+* ''0.7.0'' (2026-12-26) -- 10 more ready-made fonts, each with a written permission to share it. A notice next to the drop zone about fonts for public wikis, and a list of sites with fonts you may share. CC0 and CC BY-SA licences are recognised; other terms can be read on the licence of the font.
 * ''0.6.0'' (2026-12-26) -- Font Manager is now an online tool, no longer a plugin to install: a home page with a drop zone, the list of the fonts just converted (drag or download) and the ready-made fonts. New ''Licence'' and ''Download'' columns: the licence and the copyright notice are read in the font file and kept in the font tiddler.
 * ''0.5.0'' (2026-10-12) -- New ''Fonts'' tab in the plugin info panel: the installed fonts as a sortable table (Dynamic Table, when installed) with a draggable name, a live preview, the font type and the rank (stars), or a plain list otherwise. Star ratings now live in a `rank` field. The readme tells that imported fonts are `text/css` tiddlers.
 * ''0.4.0'' (2026-10-11) -- `.ttf` and `.otf` files are converted to WOFF2 while importing (bundled WebAssembly encoder, loaded on first use; can be turned off in the settings). Imported fonts that fail to convert are kept as they are, with a note. The readme explains how to keep fonts in their own folder in a Node.js wiki folder.

@@ -22,7 +22,10 @@ const COPYRIGHT = 0,
 // Known licences, recognised in any of the three strings
 const KNOWN = [
 	{pattern: /SIL Open Font Licen[sc]e|scripts\.sil\.org\/OFL|openfontlicense\.org/i, name: "SIL OFL 1.1", url: OFL_URL},
-	{pattern: /Apache Licen[sc]e|Apache 2|apache\.org\/licenses\/LICENSE-2/i, name: "Apache 2.0", url: "https://www.apache.org/licenses/LICENSE-2.0"}
+	{pattern: /Apache Licen[sc]e|Apache 2|apache\.org\/licenses\/LICENSE-2/i, name: "Apache 2.0", url: "https://www.apache.org/licenses/LICENSE-2.0"},
+	{pattern: /creativecommons\.org\/publicdomain\/zero/i, name: "CC0 1.0", url: "https://creativecommons.org/publicdomain/zero/1.0/"},
+	{pattern: /creativecommons\.org\/licenses\/by-sa\/3\.0/i, name: "CC BY-SA 3.0", url: "https://creativecommons.org/licenses/by-sa/3.0/"},
+	{pattern: /creativecommons\.org\/licenses\/by-sa\/4\.0/i, name: "CC BY-SA 4.0", url: "https://creativecommons.org/licenses/by-sa/4.0/"}
 ];
 
 function tagAt(view, offset) {

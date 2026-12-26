@@ -3,6 +3,7 @@ title: $:/nikorion/language/fr-FR/Home/
 Subtitle: des polices pour votre TiddlyWiki
 Intro: Prenez une police prête à l’emploi, ou convertissez les vôtres. Chaque police devient un tiddler à glisser dans votre wiki, où il n’y a aucun plugin à installer.
 Convert/Title: Convertir une police
+Convert/Licence: ''Votre wiki est public ou en ligne ?'' N’y mettez que des polices dont la licence autorise la diffusion, comme la SIL OFL, l’Apache ou la CC0 : n’importe qui peut ensuite récupérer la police dans votre wiki. Une police gratuite ne l’autorise pas toujours : beaucoup sont réservées à un usage personnel. La licence trouvée dans le fichier s’affiche après la conversion.
 Convert/Drop: Déposez ici vos fichiers TTF, OTF, WOFF ou WOFF2
 Convert/Browse: Ou choisissez-les :
 Convert/Local: La conversion se fait dans votre navigateur : aucun fichier n’est envoyé sur internet.
@@ -12,7 +13,15 @@ Converted/DownloadAll: Tout télécharger
 Converted/Temporary: Ces polices disparaissent quand vous fermez ou rechargez la page. Glissez leur nom dans votre wiki, ou téléchargez-les.
 Collection/Title: Polices prêtes à l’emploi
 Collection/Intro: Glissez le nom d’une police dans votre wiki, ouvert dans une autre fenêtre du même navigateur. Sinon, téléchargez-la, puis glissez le fichier dans votre wiki.
+Sites/Title: Où trouver des polices que vous pouvez partager
+Sites/Intro: Les deux premiers sont de loin les plus fournis, avec environ 2 000 et 2 500 familles de polices.
+Sites/Google: [[Google Fonts|https://fonts.google.com/]] : toutes ses polices peuvent être redistribuées, selon les conditions de leur licence.
+Sites/Fontsource: [[Fontsource|https://fontsource.org/]] : le catalogue de Google Fonts et d’autres polices open source, déjà en WOFF2.
+Sites/League: [[The League of Moveable Type|https://www.theleagueofmoveabletype.com/]] : une petite collection, entièrement sous licence SIL OFL.
+Sites/Collletttivo: [[Collletttivo|https://www.collletttivo.it/]] : une petite collection de polices open source, plus originales.
+Sites/DaFont: [[DaFont|https://www.dafont.com/top.php?l%5B%5D=10]], avec son filtre « Public domain / GPL / OFL » déjà activé : beaucoup de polices de titre. Le site précise que cette mention est indicative : lisez le fichier fourni avec la police.
+Sites/Warning: Sur d’autres sites, et ailleurs sur DaFont, « 100 % gratuit » veut dire en général libre d’utilisation, pas libre de diffusion.
 Licence/Title: Licences
-Licence/Text: La licence vient du fichier de police. La SIL OFL 1.1 et l’Apache 2.0 permettent de publier un wiki qui intègre la police, à condition que les mentions de licence et de droits d’auteur restent avec elle : ce sont des champs du tiddler. ⚠️ signale une police dont la licence est différente ou non indiquée : vérifiez auprès de son auteur avant de publier.
+Licence/Text: La licence vient du fichier de police ou de son auteur. Les licences SIL OFL 1.1, Apache 2.0, CC0 et CC BY-SA permettent de publier un wiki qui intègre la police, à condition que les mentions de licence et de droits d’auteur restent avec elle : ce sont des champs du tiddler. ⚠️ signale une police aux conditions différentes ou non indiquées : suivez le lien de la licence, ou survolez-le, pour les lire avant de publier. Les polices prêtes à l’emploi marquées ⚠️ peuvent être partagées, mais la plupart sont réservées à un usage non commercial, et leurs fichiers ne doivent pas être modifiés.
 Use/Title: Utiliser la police
 Use/Text: Dans votre wiki, appelez la police par son nom, par exemple `@@font-family:"Baumans"; Votre texte@@`. La [[page d’aide|$:/plugins/nikorion/font-manager]] montre les autres façons de faire.

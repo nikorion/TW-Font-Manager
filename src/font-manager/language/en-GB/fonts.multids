@@ -8,7 +8,7 @@ Fonts/Column/sample: Preview
 Fonts/Column/type: Type
 Fonts/Column/rank: Rank
 Fonts/Column/licence: Licence
-Fonts/Column/download: Download
+Fonts/Column/download: File
 Fonts/Licence/Unknown: not stated
 Fonts/Download/Hint: Download
 Fonts/DyntableHint: The list is nicer as a sortable table with a live preview: install the [[Dynamic Table|https://nikorion.github.io/TW-Dynamic-Table/]] plugin (`nikorion/dyntable`) in this wiki.

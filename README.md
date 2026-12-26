@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-An online tool, itself a TiddlyWiki, that provides fonts for your wikis: 37 ready-made ones, and your own font files turned into tiddlers.
+An online tool, itself a TiddlyWiki, that provides fonts for your wikis: 46 ready-made ones, and your own font files turned into tiddlers.
 
 **[Open the tool](https://nikorion.github.io/TW-Font-Manager/)**
 
@@ -24,7 +24,7 @@ Font Manager is not a plugin to install, and it is not in the nikorion plugin li
 
 1. Run `pnpm dev`, then drop the font file on the home page: its tiddler is written to `wiki/tiddlers/system/fonts/`.
 2. Give the tiddler a `font-type` field (`sans`, `serif`, `mono`, `script` or `fantasy`): this field moves the font from the converted list to the collection. The `rank` field (★ to ★★★★) is optional.
-3. Check the `licence` field, read in the font file: the font must be free to redistribute (SIL OFL, Apache…), since the page gives it away. Then commit the two files.
+3. Check the `licence` field, read in the font file: the font must be free to redistribute (SIL OFL, Apache, CC0…), since the page gives it away. “Free” on a font site is not enough: look for a written permission from the author, copy it into the `licence-text` field, and keep the original file, without converting it to WOFF2, if changes are not allowed. Then commit the two files.
 
 ## Development
 
@@ -52,6 +52,10 @@ Sources are in `src/font-manager/`.
 | `wiki/tiddlers/system/fonts/` | Ready-made fonts, one `@font-face` stylesheet tiddler each |
 
 ## Version history
+
+**v0.7.0 (2026-12-26)**
+
+10 more ready-made fonts, each with a written permission to share it (`licence-text` field when it is not a standard licence); notice about public wikis above the drop zone; CC0 and CC BY-SA recognised in font files.
 
 **v0.6.0 (2026-12-26)**
 

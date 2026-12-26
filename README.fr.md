@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/status-experimental-orange)
 ![TiddlyWiki](https://img.shields.io/badge/TiddlyWiki-%E2%89%A55.2.0-blue)
 
-Un utilitaire en ligne, lui-même un TiddlyWiki, qui fournit des polices pour vos wikis : 37 polices prêtes à l'emploi, et vos propres fichiers de police transformés en tiddlers.
+Un utilitaire en ligne, lui-même un TiddlyWiki, qui fournit des polices pour vos wikis : 46 polices prêtes à l'emploi, et vos propres fichiers de police transformés en tiddlers.
 
 **[Ouvrir l'utilitaire](https://nikorion.github.io/TW-Font-Manager/)**
 
@@ -24,7 +24,7 @@ Font Manager n'est pas un plugin à installer et ne figure pas dans la biblioth�
 
 1. Lancez `pnpm dev`, puis déposez le fichier de police sur la page d'accueil : son tiddler est écrit dans `wiki/tiddlers/system/fonts/`.
 2. Donnez au tiddler un champ `font-type` (`sans`, `serif`, `mono`, `script` ou `fantasy`) : ce champ fait passer la police de la liste des polices converties à la collection. Le champ `rank` (★ à ★★★★) est facultatif.
-3. Vérifiez le champ `licence`, lu dans le fichier de police : la police doit être librement redistribuable (SIL OFL, Apache…), puisque la page la distribue. Commitez ensuite les deux fichiers.
+3. Vérifiez le champ `licence`, lu dans le fichier de police : la police doit être librement redistribuable (SIL OFL, Apache, CC0…), puisque la page la distribue. « Gratuit » sur un site de polices ne suffit pas : trouvez une autorisation écrite de l'auteur, copiez-la dans le champ `licence-text`, et gardez le fichier d'origine, sans conversion en WOFF2, si les modifications ne sont pas permises. Commitez ensuite les deux fichiers.
 
 ## Développement
 
@@ -52,6 +52,10 @@ Les sources sont dans `src/font-manager/`.
 | `wiki/tiddlers/system/fonts/` | Polices prêtes à l'emploi, un tiddler de feuille de style `@font-face` chacune |
 
 ## Historique des versions
+
+**v0.7.0 (2026-12-26)**
+
+10 polices prêtes à l'emploi en plus, chacune avec une autorisation écrite de diffusion (champ `licence-text` quand ce n'est pas une licence standard) ; avertissement sur les wikis publics au-dessus de la zone de dépôt ; CC0 et CC BY-SA reconnues dans les fichiers de police.
 
 **v0.6.0 (2026-12-26)**
 

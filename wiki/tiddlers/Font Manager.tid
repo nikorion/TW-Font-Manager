@@ -32,6 +32,8 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 
 !! <<dev-lingo "Home/Convert/Title">>
 
+⚠️ <<dev-lingo "Home/Convert/Licence">>
+
 <$messagecatcher $tm-import-tiddlers=<<nk-font-add-actions>>>
 <$dropzone class="nk-font-drop">
 <p>''<<dev-lingo "Home/Convert/Drop">>''</p>
@@ -65,6 +67,18 @@ Home page of the online tool. Its text is in language/<lang>/home.multids.
 <<dev-lingo "Home/Collection/Intro">>
 
 <<dyntable filter="[prefix[$:/fonts/]has[font-type]sort[title]]" fields="nk-font-name nk-font-sample nk-font-type nk-font-rank nk-font-licence nk-font-download" editButton="no" stateTiddler="nk-font-collection">>
+
+!! <<dev-lingo "Home/Sites/Title">>
+
+<<dev-lingo "Home/Sites/Intro">>
+
+* <<dev-lingo "Home/Sites/Google">>
+* <<dev-lingo "Home/Sites/Fontsource">>
+* <<dev-lingo "Home/Sites/League">>
+* <<dev-lingo "Home/Sites/Collletttivo">>
+* <<dev-lingo "Home/Sites/DaFont">>
+
+<<dev-lingo "Home/Sites/Warning">>
 
 !! <<dev-lingo "Home/Licence/Title">>
 
